@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">RVG</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Our Profile</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#message">Message Us</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section home">
+    <h1 id="welcomeText">Hi, Welcome To Website</h1>
+    <p>Ini adalah website latihan pertama</p>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="section">
+
+    <h2>Our Profile</h2>
+
+    <!-- BANNER -->
+    <div class="banner">
+        <h3>Company Banner</h3>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="about">
+        <h3>About The Company</h3>
+        <p>
+            Kami adalah perusahaan yang bergerak di bidang teknologi dan digital 
+            yang berfokus pada pengembangan website, aplikasi, dan solusi IT 
+            untuk membantu bisnis berkembang di era digital.
+        </p>
+    </div>
+
+    <!-- VISION & MISSION -->
+    <div class="vision-mission">
+        <div class="vision">
+            <h3>Vision</h3>
+            <p>Menjadi perusahaan teknologi terbaik dan terpercaya di Indonesia.</p>
+        </div>
+
+        <div class="mission">
+            <h3>Mission</h3>
+            <ul>
+                <li>Menyediakan solusi digital inovatif</li>
+                <li>Mengutamakan kepuasan pelanggan</li>
+                <li>Meningkatkan kualitas SDM teknologi</li>
+            </ul>
+        </div>
+    </div>
+
+</section>
+
+<!-- HEADQUARTER -->
+<section class="section">
+    <h2>Our Headquarter</h2>
+    <div class="hq-container">
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Jakarta</p>
+        </div>
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Bandung</p>
+        </div>
+        <div class="hq-item">
+            <div class="circle"></div>
+            <p>Surabaya</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+    <h2>Portfolio</h2>
+
+    <div class="portfolio-container">
+        <div class="portfolio-item">
+            <div class="portfolio-box"></div>
+            <p>Website Company</p>
+        </div>
+
+        <div class="portfolio-item">
+            <div class="portfolio-box"></div>
+            <p>Aplikasi Mobile</p>
+        </div>
+
+        <div class="portfolio-item">
+            <div class="portfolio-box"></div>
+            <p>Sistem Informasi</p>
+        </div>
+    </div>
+</section>
+
+<!-- MESSAGE US -->
+<section id="message" class="section">
+    <h2>Message Us</h2>
+
+    <div class="message-wrapper">
+        <form id="messageForm">
+            <label>Nama :</label>
+            <input type="text" id="name">
+
+            <label>Tanggal Lahir :</label>
+            <input type="date" id="birthdate">
+
+            <label>Jenis Kelamin :</label>
+            <div>
+                <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+                <input type="radio" name="gender" value="Perempuan"> Perempuan
+            </div>
+
+            <label>Pesan :</label>
+            <textarea id="messageText"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="result-box">
+            <p><strong>Current time :</strong> <span id="currentTime"></span></p>
+            <p>Nama : <span id="resultName"></span></p>
+            <p>Tanggal Lahir : <span id="resultBirth"></span></p>
+            <p>Jenis Kelamin : <span id="resultGender"></span></p>
+            <p>Pesan : <span id="resultMessage"></span></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Created By Revaldo
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
